@@ -1,3 +1,5 @@
+<img width="1365" height="1131" alt="retailops-dashboard" src="https://github.com/user-attachments/assets/2dd638ca-b8e2-453d-8ca7-127a1caa52d2" />
+
 # RetailOps — SQL Inventory & Sales Analytics
 
 **SQLite · Python 3.10+ · SQL reporting · Transaction-safe orders · Restock recommendations · Browser dashboard**
