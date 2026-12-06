@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450"><rect width="1000" height="450" fill="#f4f7fb"/>
+<style>text{font-family:Arial,sans-serif;fill:#25324a}.title{font-size:17px;font-weight:bold}.field{font-size:14px}.edge{stroke:#94a3b8;stroke-width:3;fill:none}rect.entity{fill:white;stroke:#cbd5e1;stroke-width:2;rx:12}</style>
+<path class="edge" d="M225 117 H310 V90 H410"/><path class="edge" d="M605 90 H700"/><path class="edge" d="M605 315 H700 V110"/><path class="edge" d="M210 310 H305 V315 H400"/><path class="edge" d="M800 150 V200 H500 V270"/><path class="edge" d="M500 350 V390 H800 V370"/>
+<rect class="entity" x="30" y="60" width="200" height="110"/><text class="title" x="50" y="88">SUPPLIERS</text><text class="field" x="50" y="114">id · name</text><text class="field" x="50" y="138">lead_time_days</text>
+<rect class="entity" x="400" y="40" width="210" height="135"/><text class="title" x="420" y="69">PRODUCTS</text><text class="field" x="420" y="95">sku · supplier_id</text><text class="field" x="420" y="119">price · cost · stock</text><text class="field" x="420" y="143">reorder thresholds</text>
+<rect class="entity" x="710" y="45" width="240" height="115"/><text class="title" x="730" y="74">ORDER_ITEMS</text><text class="field" x="730" y="100">order_id · product_id</text><text class="field" x="730" y="124">quantity · price · cost</text>
+<rect class="entity" x="30" y="255" width="205" height="100"/><text class="title" x="50" y="285">CUSTOMERS</text><text class="field" x="50" y="313">id · name · email</text>
+<rect class="entity" x="400" y="260" width="205" height="105"/><text class="title" x="420" y="289">ORDERS</text><text class="field" x="420" y="316">id · customer_id</text><text class="field" x="420" y="340">placed_at</text>
+<rect class="entity" x="710" y="267" width="240" height="107"/><text class="title" x="730" y="296">STOCK_MOVEMENTS</text><text class="field" x="730" y="320">product_id · order_id</text><text class="field" x="730" y="344">quantity_change · type</text>
+</svg>
